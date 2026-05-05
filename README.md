@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TryMogMe
 
-## Getting Started
+TryMogMe is an original face-arena web app built with Next.js and Supabase. It keeps the same broad product category as Omoggle while shipping its own brand, theme, flows, and implementation.
 
-First, run the development server:
+## What ships
+
+- Editorial landing page with a stronger visual system and global 18+ gate
+- Guest-first identity flow backed by Supabase
+- Solo scan lab using MediaPipe face landmarks in the browser
+- Ranked queue and private room creation/join flows
+- Match persistence, Elo updates, and a real leaderboard
+- Browser-to-browser WebRTC signaling through Next.js API routes + Supabase storage
+- Claim page prepared for Google OAuth
+- Privacy, privacy choices, terms, and takedown pages
+
+## Stack
+
+- Next.js 16 App Router
+- React 19
+- Tailwind CSS 4
+- Supabase hosted project + SQL migrations
+- MediaPipe Tasks Vision
+
+## Local setup
+
+1. Install dependencies.
+
+```bash
+npm install
+```
+
+2. Copy the example env file if you are setting up a fresh environment.
+
+```bash
+cp .env.example .env.local
+```
+
+3. Start the app.
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Supabase
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This repo includes a migration in `supabase/migrations/202605051150_init_trymogme.sql`.
 
-## Learn More
+Useful commands:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run supabase:push
+npx supabase db pull
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The current workspace is already linked to a hosted Supabase project. For a fresh clone, link your own project before pushing migrations.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Google sign-in
 
-## Deploy on Vercel
+The claim page is wired for Google OAuth, but Google auth is intentionally gated behind `NEXT_PUBLIC_ENABLE_GOOGLE_AUTH`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+To activate it:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Create a Google OAuth client.
+2. Add the provider credentials in Supabase Auth.
+3. Add the callback URL for your deployed domain and local dev URL.
+4. Set `NEXT_PUBLIC_ENABLE_GOOGLE_AUTH=true` in `.env.local`.
+
+## Verification notes
+
+The following checks were run in this workspace:
+
+- `npm run typecheck`
+- `npm run lint`
+- `npm run build`
+- Local API probe for guest creation, scan save, private room join, match creation, and leaderboard writes
+
+## Product notes
+
+- Face metrics are calculated locally in the browser and stored as summary values for gameplay.
+- Guest progress can be claimed later into a permanent profile.
+- The live duel path uses WebRTC with Google STUN and a polling-based signaling layer.
+- If you want fully hardened production media connectivity, add TURN or move the media layer to LiveKit or a similar managed SFU.
