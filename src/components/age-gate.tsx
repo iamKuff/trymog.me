@@ -30,7 +30,7 @@ export function AgeGate() {
           Adults only.
         </h2>
         <p className="mt-4 text-base leading-8 text-white/72">
-          TryMogMe includes live video rooms and adult-only competitive flows.
+          Ommogle - Replica includes live video rooms and adult-only competitive flows.
           By entering, you affirm that you are at least 18 years old.
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">

@@ -15,13 +15,13 @@ export function SiteHeader() {
       <div className="flex items-center justify-between rounded-[1.6rem] border border-[var(--line)] bg-[rgba(255,250,242,0.7)] px-4 py-3 shadow-[0_20px_60px_rgba(19,18,15,0.06)] backdrop-blur-xl">
         <Link href="/" className="flex items-center gap-3">
           <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[var(--ink)] text-sm font-black uppercase tracking-[0.16em] text-[var(--paper)]">
-            TM
+            OR
           </span>
           <div className="hidden sm:block">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--muted)]">
-              TryMogMe
+              Ommogle - Replica
             </p>
-            <p className="text-sm text-[var(--ink)]">Sharper arena, original build.</p>
+            <p className="text-sm text-[var(--ink)]">Replica arena, sharper execution.</p>
           </div>
         </Link>
         <nav className="hidden items-center gap-2 md:flex">

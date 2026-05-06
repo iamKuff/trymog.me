@@ -1,2 +1,2 @@
--- TryMogMe starts empty by default.
+-- Ommogle - Replica starts empty by default.
 -- Run scans and matches locally to generate real leaderboard data.

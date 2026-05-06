@@ -5,7 +5,7 @@ export default function PrivacyPage() {
     <div className="grid gap-6">
       <section className="soft-panel">
         <p className="eyebrow">Privacy</p>
-        <h1 className="section-title">Privacy policy for TryMogMe.</h1>
+        <h1 className="section-title">Privacy policy for Ommogle - Replica.</h1>
         <p className="section-copy">
           This project keeps biometric-style processing local to the browser and
           stores only the minimum score summary needed to run the app.
@@ -28,7 +28,7 @@ export default function PrivacyPage() {
         <article className="prose-card">
           <h2>What we do not store</h2>
           <p>
-            TryMogMe does not record live calls in this build and does not keep
+            Ommogle - Replica does not record live calls in this build and does not keep
             full video archives of arena sessions. Live media is peer-to-peer
             browser traffic used only while a duel is active.
           </p>

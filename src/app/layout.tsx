@@ -17,9 +17,9 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TryMogMe",
+  title: "Ommogle - Replica",
   description:
-    "TryMogMe is an original 1v1 face arena with solo scans, private rooms, ranked ladders, and a cleaner visual identity.",
+    "Ommogle - Replica is a 1v1 face arena with solo scans, private rooms, ranked ladders, and a cleaner visual identity.",
 };
 
 export default function RootLayout({

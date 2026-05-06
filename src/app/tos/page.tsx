@@ -3,7 +3,7 @@ export default function TermsPage() {
     <div className="grid gap-6">
       <section className="soft-panel">
         <p className="eyebrow">Terms</p>
-        <h1 className="section-title">Terms of use for TryMogMe.</h1>
+        <h1 className="section-title">Terms of use for Ommogle - Replica.</h1>
         <p className="section-copy">
           This arena is for adults only. Respectful conduct, local-law
           compliance, and honest use of the camera flow are required.

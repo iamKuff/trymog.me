@@ -5,7 +5,7 @@ export default function PrivacyChoicesPage() {
         <p className="eyebrow">Privacy choices</p>
         <h1 className="section-title">Sensitive data is limited to product operation.</h1>
         <p className="section-copy">
-          This page explains how TryMogMe should handle score summaries and any
+          This page explains how Ommogle - Replica should handle score summaries and any
           future moderation evidence if you expand the platform.
         </p>
       </section>

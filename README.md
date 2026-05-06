@@ -1,6 +1,6 @@
-# TryMogMe
+# Ommogle - Replica
 
-TryMogMe is an original face-arena web app built with Next.js and Supabase. It keeps the same broad product category as Omoggle while shipping its own brand, theme, flows, and implementation.
+Ommogle - Replica is a face-arena web app built with Next.js and Supabase. It keeps the same broad product category while shipping its own theme, flows, and implementation.
 
 ## What ships
 
@@ -45,7 +45,7 @@ npm run dev
 
 ## Supabase
 
-This repo includes a migration in `supabase/migrations/202605051150_init_trymogme.sql`.
+This repo includes a migration in `supabase/migrations/202605051150_init_ommogle_replica.sql`.
 
 Useful commands:
 

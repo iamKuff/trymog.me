@@ -15,7 +15,7 @@ export default function Home() {
           </div>
           <div className="space-y-5">
             <div className="space-y-4">
-              <p className="eyebrow">TryMogMe</p>
+              <p className="eyebrow">Ommogle - Replica</p>
               <h1 className="max-w-4xl text-5xl font-black uppercase leading-[0.94] tracking-[-0.05em] text-[var(--ink)] sm:text-6xl lg:text-8xl">
                 Original arena energy, cleaner product, sharper execution.
               </h1>
@@ -106,7 +106,7 @@ export default function Home() {
             Everything important sits in plain view.
           </h2>
           <p className="section-copy">
-            TryMogMe keeps the concept tight: face scan, ladder, live duel, and
+            Ommogle - Replica keeps the concept tight: face scan, ladder, live duel, and
             private rooms. It avoids decorative dead ends and keeps the core
             loop obvious on desktop and mobile.
           </p>

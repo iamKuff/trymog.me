@@ -1,7 +1,7 @@
-export const AGE_ACK_KEY = "trymogme_age_ack";
-export const GUEST_TOKEN_KEY = "trymogme_guest_token";
-export const LAST_SCAN_ID_KEY = "trymogme_last_scan_id";
-export const LAST_MATCH_ID_KEY = "trymogme_last_match_id";
+export const AGE_ACK_KEY = "ommogle_replica_age_ack";
+export const GUEST_TOKEN_KEY = "ommogle_replica_guest_token";
+export const LAST_SCAN_ID_KEY = "ommogle_replica_last_scan_id";
+export const LAST_MATCH_ID_KEY = "ommogle_replica_last_match_id";
 
 export function getGuestToken() {
   if (typeof window === "undefined") {
